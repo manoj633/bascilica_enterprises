@@ -42,6 +42,7 @@
                 <li>
                   <a href="#portfolio" class="header__nav-link">Portfolio</a>
                 </li>
+                <li><a href="#gallery" class="header__nav-link">Gallery</a></li>
                 <li>
                   <a href="#testimonials" class="header__nav-link"
                     >Testimonials</a
@@ -69,7 +70,7 @@
 
     <!-- Hero Section -->
     <section class="hero" id="home">
-      <div class="hero__background">
+      <div class="hero__background>
         <div class="hero__video-overlay"></div>
       </div>
 
@@ -111,7 +112,7 @@
                     <span class="hero__stat-label">Projects Completed</span>
                   </div>
                   <div class="hero__stat">
-                    <span class="hero__stat-number">10+</span>
+                    <span class="hero__stat-number">10</span>
                     <span class="hero__stat-label">Years Experience</span>
                   </div>
                 </div>
@@ -479,6 +480,47 @@
       </div>
     </section>
 
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">
+            <span class="section__title-main">Our Work Gallery</span>
+            <span class="section__title-sub">Before & After Results</span>
+          </h2>
+          <p class="section__description">
+            See the transformation in our waterproofing projects through these before and after photos
+          </p>
+        </div>
+        <div class="gallery__grid"></div>
+      </div>
+
+      <!-- Lightbox -->
+      <div class="lightbox">
+        <div class="lightbox__controls">
+          <div class="lightbox__counter">1/4</div>
+          <button class="lightbox__close">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+        <div class="lightbox__content">
+          <div class="lightbox__img-container">
+            <img src="" alt="" class="lightbox__img">
+          </div>
+        </div>
+        <button class="lightbox__nav lightbox__prev">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="lightbox__nav lightbox__next">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+        <div class="lightbox__caption">
+          <h3 class="lightbox__title"></h3>
+          <p class="lightbox__category"></p>
+        </div>
+      </div>
+    </section>
+
     <!-- Testimonials Section -->
     <section class="testimonials" id="testimonials">
       <div class="container">
@@ -547,6 +589,46 @@
             </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- Google Reviews Carousel Section -->
+    <section class="google-reviews" id="google-reviews">
+      <div class="container">
+        <div class="google-reviews__header">
+          <div class="google-reviews__heading-row">
+            <img
+              class="google-reviews__logo"
+              src="https://www.google.com/images/branding/googleg/1x/googleg_standard_color_128dp.png"
+              alt="Google Reviews"
+            />
+            <div class="google-reviews__rating">
+              <div class="google-review-card__stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <span>5.0 · 15 reviews</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="google-carousel">
+          <button class="google-carousel__btn google-carousel__btn--prev">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          
+          <div class="google-carousel__track">
+            <!-- Review cards will be populated by JavaScript -->
+          </div>
+
+          <button class="google-carousel__btn google-carousel__btn--next">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+        <div class="google-carousel__dots"></div>
       </div>
     </section>
 
@@ -750,6 +832,10 @@
       </div>
     </footer>
 
+    <!-- Scripts -->
+    <script src="gallery-data.js"></script>
     <script src="script.js"></script>
+  </body>
+</html>
   </body>
 </html>
